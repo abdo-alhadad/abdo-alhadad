@@ -9,8 +9,8 @@ CS and AI student in Damietta, Egypt. I build things for the web, and I'm workin
 
 ## Projects
 
-- **[abdo-portfolio](https://github.com/hguuuffuu-creator/abdo-portfolio)** — my personal site, written in plain HTML, CSS and JavaScript with no frameworks. Live at [abdo-alrahman-portfolio.surge.sh](https://abdo-alrahman-portfolio.surge.sh).
-- **[Smart Voice Assistant](https://github.com/abdoalrahmanalhadad745-dotcom/Smart-Voice-Assistant-)** — a small voice assistant built with Python.
+- **[abdo-portfolio](https://github.com/abdo-alhadad/abdo-portfolio)**: my personal site, written in plain HTML, CSS and JavaScript with no frameworks. Live at [abdo-alrahman-portfolio.surge.sh](https://abdo-alrahman-portfolio.surge.sh).
+- **[Smart Voice Assistant](https://github.com/abdoalrahmanalhadad745-dotcom/Smart-Voice-Assistant-)**: a small voice assistant built with Python.
 
 ## Find me
 
