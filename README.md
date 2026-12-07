@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Abdo 👋
 
-<!--
-**hguuuffuu-creator/hguuuffuu-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS and AI student in Damietta, Egypt. I build things for the web, and I'm working toward backend development.
 
-Here are some ideas to get you started:
+- 🔭 Building my [personal portfolio](https://abdo-alrahman-portfolio.surge.sh) and small Python projects
+- 🌱 Learning backend development: Python, SQL, Django, and Git
+- 🧰 Working with HTML, CSS, JavaScript, Python, and MySQL
+- 📫 Reach me at [abdoalrahmanalhadad765@gmail.com](mailto:abdoalrahmanalhadad765@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **[abdo-portfolio](https://github.com/hguuuffuu-creator/abdo-portfolio)** — my personal site, written in plain HTML, CSS and JavaScript with no frameworks. Live at [abdo-alrahman-portfolio.surge.sh](https://abdo-alrahman-portfolio.surge.sh).
+- **[Smart Voice Assistant](https://github.com/abdoalrahmanalhadad745-dotcom/Smart-Voice-Assistant-)** — a small voice assistant built with Python.
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/abdo-al-hadad-a4734038a) · [Portfolio](https://abdo-alrahman-portfolio.surge.sh)
